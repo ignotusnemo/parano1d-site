@@ -46,8 +46,15 @@
       "maintainer": "noid.bet",
       "url": "https://noid.bet/build.html#c",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["CROWDFUNDING", "BOUNTIES", "ESCROW", "NATIVE CONTRACTS"],
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "CROWDFUNDING",
+        "BOUNTIES",
+        "ESCROW",
+        "NATIVE CONTRACTS"
+      ],
       "notes": "Experimental service. Posting crowdfunds or bounties requires NOIDBET holdings. Bounty completion is approved by the requester. Recovery follows the escrow deadline."
     },
     {
@@ -58,7 +65,9 @@
       "maintainer": "lucasan123",
       "url": "https://parano1d-pool.fun/",
       "source": "closed",
-      "tags": ["PUBLIC POOL"]
+      "tags": [
+        "PUBLIC POOL"
+      ]
     },
     {
       "id": "peakpool",
@@ -68,7 +77,11 @@
       "maintainer": "PeakMiner",
       "url": "https://github.com/peakminer/peakpool/blob/main/deployments/parano1d/README.md",
       "source": "closed",
-      "tags": ["SELF-HOSTED", "SOLO", "STRATUM V2"]
+      "tags": [
+        "SELF-HOSTED",
+        "SOLO",
+        "STRATUM V2"
+      ]
     },
     {
       "id": "innovlab-pool",
@@ -79,7 +92,9 @@
       "url": "https://noid.innovlab.cc/",
       "supportUrl": "https://discord.gg/NDVsmSJ72X",
       "source": "closed",
-      "tags": ["PUBLIC POOL"]
+      "tags": [
+        "PUBLIC POOL"
+      ]
     },
     {
       "id": "suprnova-pool",
@@ -89,7 +104,12 @@
       "maintainer": "suprnova.cc",
       "url": "https://noid.suprnova.cc/",
       "source": "closed",
-      "tags": ["PUBLIC POOL", "PPLNS", "STRATUM", "TLS"]
+      "tags": [
+        "PUBLIC POOL",
+        "PPLNS",
+        "STRATUM",
+        "TLS"
+      ]
     },
     {
       "id": "rplant",
@@ -100,7 +120,12 @@
       "url": "https://pool.rplant.xyz/#parano1d#connect",
       "supportUrl": "https://discord.gg/eHzNXmp",
       "source": "closed",
-      "tags": ["PUBLIC POOL", "STRATUM", "TLS", "HOURLY PAYOUTS"]
+      "tags": [
+        "PUBLIC POOL",
+        "STRATUM",
+        "TLS",
+        "HOURLY PAYOUTS"
+      ]
     },
     {
       "id": "alphapool",
@@ -110,7 +135,12 @@
       "maintainer": "AlphaPool",
       "url": "https://no1d.alphapool.tech/",
       "source": "closed",
-      "tags": ["PUBLIC POOL", "PROP", "SOLO", "STRATUM"]
+      "tags": [
+        "PUBLIC POOL",
+        "PROP",
+        "SOLO",
+        "STRATUM"
+      ]
     },
     {
       "id": "gb-parano1d-solo",
@@ -120,7 +150,12 @@
       "maintainer": "gustlborg",
       "url": "https://github.com/gustlborg/gb-parano1d-solo",
       "source": "closed",
-      "tags": ["SELF-HOSTED", "SOLO", "STRATUM", "DOCKER"]
+      "tags": [
+        "SELF-HOSTED",
+        "SOLO",
+        "STRATUM",
+        "DOCKER"
+      ]
     },
     {
       "id": "rabid-pool",
@@ -130,7 +165,11 @@
       "maintainer": "Rabid Mining",
       "url": "https://pool.rabidmining.com/noid#pool",
       "source": "closed",
-      "tags": ["PUBLIC POOL", "PPLNS", "STRATUM"]
+      "tags": [
+        "PUBLIC POOL",
+        "PPLNS",
+        "STRATUM"
+      ]
     },
     {
       "id": "luckypool",
@@ -140,7 +179,12 @@
       "maintainer": "LuckyPool.IO",
       "url": "https://noid.luckypool.io/",
       "source": "closed",
-      "tags": ["PUBLIC POOL", "STRATUM", "PROP", "REGIONAL ENDPOINTS"]
+      "tags": [
+        "PUBLIC POOL",
+        "STRATUM",
+        "PROP",
+        "REGIONAL ENDPOINTS"
+      ]
     },
     {
       "id": "hashborn-noid-miner",
@@ -150,7 +194,12 @@
       "maintainer": "hashborn72",
       "url": "https://github.com/hashborn72/noid_miner",
       "source": "closed",
-      "tags": ["NVIDIA", "WINDOWS", "LINUX", "HIVEOS"]
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS"
+      ]
     },
     {
       "id": "noid-gpu-miner",
@@ -160,7 +209,12 @@
       "maintainer": "lucasan123",
       "url": "https://github.com/lucasan123/noid-gpu-miner",
       "source": "closed",
-      "tags": ["NVIDIA", "WINDOWS", "LINUX", "HIVEOS"]
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS"
+      ]
     },
     {
       "id": "peakminer",
@@ -170,7 +224,13 @@
       "maintainer": "PeakMiner",
       "url": "https://github.com/peakminer/peakminer/releases/latest",
       "source": "closed",
-      "tags": ["NVIDIA", "WINDOWS", "LINUX", "HIVEOS", "STRATUM V2"]
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS",
+        "STRATUM V2"
+      ]
     },
     {
       "id": "invminer",
@@ -181,7 +241,12 @@
       "url": "https://github.com/getrigeos/INVminer-Release",
       "supportUrl": "https://discord.gg/NDVsmSJ72X",
       "source": "closed",
-      "tags": ["CPU", "NVIDIA", "LINUX", "HIVEOS"]
+      "tags": [
+        "CPU",
+        "NVIDIA",
+        "LINUX",
+        "HIVEOS"
+      ]
     },
     {
       "id": "ntmminer-noid",
@@ -191,7 +256,13 @@
       "maintainer": "haiik-q",
       "url": "https://www.ntmminer.com/download/noid",
       "source": "closed",
-      "tags": ["CPU", "NVIDIA", "WINDOWS", "LINUX", "HIVEOS"]
+      "tags": [
+        "CPU",
+        "NVIDIA",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS"
+      ]
     },
     {
       "id": "gb-parano1d-miner",
@@ -201,7 +272,13 @@
       "maintainer": "gustlborg",
       "url": "https://github.com/gustlborg/gb-miner",
       "source": "closed",
-      "tags": ["NVIDIA", "WINDOWS", "LINUX", "HIVEOS", "STRATUM"],
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS",
+        "STRATUM"
+      ],
       "notes": "Supports GTX 900/10/16, RTX 20/30/40/50, Volta and selected Tesla cards. The published NOID developer fee is 2%. Driver requirements vary by GPU family."
     },
     {
@@ -212,7 +289,13 @@
       "maintainer": "0xHashRaptor",
       "url": "https://github.com/0xHashRaptor/ForgeMiner/releases/latest",
       "source": "closed",
-      "tags": ["NVIDIA", "AMD", "WINDOWS", "LINUX", "HIVEOS"]
+      "tags": [
+        "NVIDIA",
+        "AMD",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS"
+      ]
     },
     {
       "id": "noid-gpu-amd",
@@ -222,7 +305,13 @@
       "maintainer": "lucasan123",
       "url": "https://github.com/lucasan123/Noid-gpu-amd/releases/latest",
       "source": "closed",
-      "tags": ["AMD", "WINDOWS", "LINUX", "HIVEOS", "OPENCL"]
+      "tags": [
+        "AMD",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS",
+        "OPENCL"
+      ]
     },
     {
       "id": "fl4shminer",
@@ -232,7 +321,11 @@
       "maintainer": "Fl4sh9174",
       "url": "https://github.com/Fl4sh9174/Fl4shMiner",
       "source": "closed",
-      "tags": ["NVIDIA", "WINDOWS", "HIVEOS"]
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "HIVEOS"
+      ]
     },
     {
       "id": "suprminer",
@@ -242,7 +335,13 @@
       "maintainer": "ocminer",
       "url": "https://github.com/ocminer/suprminer/releases",
       "source": "closed",
-      "tags": ["NVIDIA", "WINDOWS", "LINUX", "HIVEOS", "NO DEV FEE"]
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS",
+        "NO DEV FEE"
+      ]
     },
     {
       "id": "onezerominer",
@@ -252,7 +351,12 @@
       "maintainer": "OneZeroMiner",
       "url": "https://github.com/OneZeroMiner/onezerominer/releases/latest",
       "source": "closed",
-      "tags": ["NVIDIA", "WINDOWS", "LINUX", "HIVEOS"]
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS"
+      ]
     },
     {
       "id": "srbminer-multi",
@@ -262,7 +366,13 @@
       "maintainer": "doktor83",
       "url": "https://github.com/doktor83/SRBMiner-Multi/releases/latest",
       "source": "closed",
-      "tags": ["NVIDIA", "AMD", "WINDOWS", "LINUX", "HIVEOS"]
+      "tags": [
+        "NVIDIA",
+        "AMD",
+        "WINDOWS",
+        "LINUX",
+        "HIVEOS"
+      ]
     },
     {
       "id": "gozero-assistant",
@@ -272,7 +382,12 @@
       "maintainer": "AlexZeroZero",
       "url": "https://github.com/AlexZeroZero/GozeroAssistant",
       "source": "open",
-      "tags": ["NVIDIA", "WINDOWS", "MINING ASSISTANT", "BETA"]
+      "tags": [
+        "NVIDIA",
+        "WINDOWS",
+        "MINING ASSISTANT",
+        "BETA"
+      ]
     },
     {
       "id": "noidminer-pascal",
@@ -282,7 +397,13 @@
       "maintainer": "gacanga",
       "url": "https://github.com/gacanga/NoidMiner",
       "source": "open",
-      "tags": ["NVIDIA", "PASCAL", "WINDOWS", "LINUX", "NO DEV FEE"]
+      "tags": [
+        "NVIDIA",
+        "PASCAL",
+        "WINDOWS",
+        "LINUX",
+        "NO DEV FEE"
+      ]
     },
     {
       "id": "noid-mac-miner",
@@ -292,7 +413,13 @@
       "maintainer": "cryptoresetlife",
       "url": "https://github.com/cryptoresetlife/noid-mac-miner",
       "source": "open",
-      "tags": ["CPU", "APPLE SILICON", "MACOS", "METAL GPU", "EXPERIMENTAL"]
+      "tags": [
+        "CPU",
+        "APPLE SILICON",
+        "MACOS",
+        "METAL GPU",
+        "EXPERIMENTAL"
+      ]
     },
     {
       "id": "safetrade",
@@ -304,7 +431,10 @@
       "detailsUrl": "https://support.safetrade.com/hc/en-us/articles/48550294413581-Parano1d-NOID-has-been-listed-on-SafeTrade",
       "announcementUrl": "https://x.com/safetrade/status/2094611931998876122",
       "source": "not-applicable",
-      "tags": ["NOID/USDT", "SPOT MARKET"]
+      "tags": [
+        "NOID/USDT",
+        "SPOT MARKET"
+      ]
     },
     {
       "id": "parano1d-pool-explorer",
@@ -314,7 +444,10 @@
       "maintainer": "lucasan123",
       "url": "https://parano1d-pool.fun/explorer/",
       "source": "closed",
-      "tags": ["BLOCK EXPLORER", "NETWORK DATA"]
+      "tags": [
+        "BLOCK EXPLORER",
+        "NETWORK DATA"
+      ]
     },
     {
       "id": "noid-explorer",
@@ -326,7 +459,12 @@
       "url": "https://noidexplorer.org/",
       "detailsUrl": "https://github.com/gustlborg/gb-parano1d-permanode",
       "source": "open",
-      "tags": ["PINNED", "BLOCK EXPLORER", "PERMANODE", "JSON API"]
+      "tags": [
+        "PINNED",
+        "BLOCK EXPLORER",
+        "PERMANODE",
+        "JSON API"
+      ]
     },
     {
       "id": "noid-mempool-explorer",
@@ -336,7 +474,11 @@
       "maintainer": "noid.space",
       "url": "https://noidexplorer.space/",
       "source": "not-applicable",
-      "tags": ["MEMPOOL", "FEE RATES", "NETWORK DATA"]
+      "tags": [
+        "MEMPOOL",
+        "FEE RATES",
+        "NETWORK DATA"
+      ]
     },
     {
       "id": "gozero-noid-explorer",
@@ -346,7 +488,11 @@
       "maintainer": "Gozero",
       "url": "https://gozero.trade/noid",
       "source": "not-applicable",
-      "tags": ["BLOCK EXPLORER", "NETWORK DATA", "MINING POOLS"]
+      "tags": [
+        "BLOCK EXPLORER",
+        "NETWORK DATA",
+        "MINING POOLS"
+      ]
     },
     {
       "id": "miningchamp",
@@ -356,7 +502,11 @@
       "maintainer": "MiningChamp",
       "url": "https://miningchamp.com/coin/parano1d",
       "source": "not-applicable",
-      "tags": ["MINING POOLS", "NETWORK DATA", "STRATUM"]
+      "tags": [
+        "MINING POOLS",
+        "NETWORK DATA",
+        "STRATUM"
+      ]
     },
     {
       "id": "powmonkey",
@@ -366,7 +516,11 @@
       "maintainer": "PowMonkey",
       "url": "https://powmonkey.com/emissions.html",
       "source": "not-applicable",
-      "tags": ["EMISSION MODEL", "ALLOCATION SCHEDULE", "SOURCE REFERENCES"]
+      "tags": [
+        "EMISSION MODEL",
+        "ALLOCATION SCHEDULE",
+        "SOURCE REFERENCES"
+      ]
     },
     {
       "id": "coingecko",
@@ -376,7 +530,11 @@
       "maintainer": "CoinGecko",
       "url": "https://www.coingecko.com/en/coins/parano1d",
       "source": "not-applicable",
-      "tags": ["MARKET TRACKER", "PRICE CHART", "MARKET DATA"]
+      "tags": [
+        "MARKET TRACKER",
+        "PRICE CHART",
+        "MARKET DATA"
+      ]
     },
     {
       "id": "whattomine",
@@ -386,7 +544,11 @@
       "maintainer": "WhatToMine",
       "url": "https://whattomine.com/coins/477-noid-poseidon2b",
       "source": "not-applicable",
-      "tags": ["MINING CALCULATOR", "NETWORK DATA", "PROFITABILITY"]
+      "tags": [
+        "MINING CALCULATOR",
+        "NETWORK DATA",
+        "PROFITABILITY"
+      ]
     },
     {
       "id": "coinpaprika",
@@ -396,7 +558,11 @@
       "maintainer": "CoinPaprika",
       "url": "https://coinpaprika.com/coin/noid-parano1d/",
       "source": "not-applicable",
-      "tags": ["MARKET TRACKER", "PRICE CHART", "MARKET DATA"]
+      "tags": [
+        "MARKET TRACKER",
+        "PRICE CHART",
+        "MARKET DATA"
+      ]
     },
     {
       "id": "ethereum-research",
@@ -406,7 +572,10 @@
       "maintainer": "Ignotus Nemo",
       "url": "https://ethresear.ch/t/ethereum-lessons-from-a-live-end-to-end-pq-proof-native-protocol/25730",
       "source": "not-applicable",
-      "tags": ["ARCHITECTURE", "POST-QUANTUM"]
+      "tags": [
+        "ARCHITECTURE",
+        "POST-QUANTUM"
+      ]
     },
     {
       "id": "poseidon2b-ethereum-research",
@@ -416,7 +585,10 @@
       "maintainer": "Ignotus Nemo",
       "url": "https://ethresear.ch/t/poseidon2b-is-secure/25865",
       "source": "not-applicable",
-      "tags": ["CRYPTOGRAPHY", "POSEIDON2B"]
+      "tags": [
+        "CRYPTOGRAPHY",
+        "POSEIDON2B"
+      ]
     },
     {
       "id": "cryptography-mailing-list",
@@ -426,7 +598,10 @@
       "maintainer": "Ignotus Nemo",
       "url": "https://www.metzdowd.com/pipermail/cryptography/2026-August/039748.html",
       "source": "not-applicable",
-      "tags": ["CRYPTOGRAPHY", "BINARY FIELDS"]
+      "tags": [
+        "CRYPTOGRAPHY",
+        "BINARY FIELDS"
+      ]
     },
     {
       "id": "programmable-rights-cryptography",
@@ -436,7 +611,10 @@
       "maintainer": "Ignotus Nemo",
       "url": "https://www.metzdowd.com/pipermail/cryptography/2026-September/039772.html",
       "source": "not-applicable",
-      "tags": ["CONTRACTS", "RECURSION"]
+      "tags": [
+        "CONTRACTS",
+        "RECURSION"
+      ]
     },
     {
       "id": "bitcointalk",
@@ -446,69 +624,119 @@
       "maintainer": "Ignotus Nemo",
       "url": "https://bitcointalk.org/index.php?topic=5590832.0",
       "source": "not-applicable",
-      "tags": ["ANNOUNCEMENTS", "DISCUSSION"]
+      "tags": [
+        "ANNOUNCEMENTS",
+        "DISCUSSION"
+      ]
     },
     {
       "id": "noidium",
       "category": "apps",
-      "relatedCategories": ["analytics"],
+      "relatedCategories": [
+        "analytics",
+        "tools"
+      ],
       "name": "Noidium",
-      "description": "Parano1d analytics and on-chain trading platform with token markets, an NFT marketplace and archived chain data.",
+      "description": "Parano1d platform with a non-custodial web wallet and Chrome extension, token and NFT markets, ONE staking, live mempool, public REST/WebSocket data API, and OAuth 2.1 MCP server.",
       "maintainer": "Noidium / Mathias",
       "url": "https://noidium.com/",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["ANALYTICS", "TRADING", "EXPLORER", "NFT MARKETPLACE"]
+      "platforms": [
+        "web",
+        "chrome"
+      ],
+      "tags": [
+        "WALLET",
+        "API",
+        "MCP",
+        "EXPLORER",
+        "STAKING",
+        "NFT MARKETPLACE"
+      ],
+      "detailsUrl": "https://docs.noidium.com/",
+      "supportUrl": "https://noidium.com/support"
     },
     {
       "id": "octonoid",
       "category": "apps",
-      "relatedCategories": ["analytics"],
+      "relatedCategories": [
+        "analytics"
+      ],
       "name": "Octonoid",
       "description": "Community platform with a Parano1d explorer, token market, holder analytics and an NFT portal.",
       "maintainer": "AllisRED / Octonoid",
       "url": "https://octonoid.org/",
       "detailsUrl": "https://octonoid.org/about",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["ANALYTICS", "MARKETS", "HOLDERS", "EXPLORER"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "ANALYTICS",
+        "MARKETS",
+        "HOLDERS",
+        "EXPLORER"
+      ]
     },
     {
       "id": "octonoid-tracker-bot",
       "category": "apps",
-      "relatedCategories": ["analytics"],
+      "relatedCategories": [
+        "analytics"
+      ],
       "name": "Octonoid Tracker Bot",
       "description": "Telegram bot for Parano1d token buy alerts and on-chain market activity.",
       "maintainer": "AllisRED / Octonoid",
       "url": "https://octonoid.org/bot",
       "supportUrl": "https://t.me/OctonoidTrackerBot",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["TELEGRAM", "ALERTS", "MARKET DATA"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "TELEGRAM",
+        "ALERTS",
+        "MARKET DATA"
+      ]
     },
     {
       "id": "parano1d-nav",
       "category": "apps",
-      "relatedCategories": ["analytics"],
+      "relatedCategories": [
+        "analytics"
+      ],
       "name": "Parano1d NAV",
       "description": "Community ecosystem directory with a live network dashboard, recent blocks and network trends.",
       "maintainer": "Apoloniato",
       "url": "https://parano1d.io/",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["DIRECTORY", "NETWORK DATA", "DASHBOARD"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "DIRECTORY",
+        "NETWORK DATA",
+        "DASHBOARD"
+      ]
     },
     {
       "id": "noidscan-pocket-watch",
       "category": "apps",
-      "relatedCategories": ["analytics"],
+      "relatedCategories": [
+        "analytics"
+      ],
       "name": "NOIDSCAN Pocket Watch",
       "description": "Live Parano1d block clock presented as an interactive pocket watch.",
       "maintainer": "Parano1c",
       "url": "https://noidscan.com/",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["LIVE BLOCKS", "VISUALIZATION"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "LIVE BLOCKS",
+        "VISUALIZATION"
+      ]
     },
     {
       "id": "parano1d-mcp",
@@ -520,9 +748,44 @@
       "sourceUrl": "https://github.com/noidium/parano1d-mcp/tree/main/src",
       "supportUrl": "https://github.com/noidium/parano1d-mcp/issues",
       "source": "open",
-      "platforms": ["windows", "linux", "macos"],
-      "tags": ["MCP", "RPC", "RUST", "APACHE 2.0"],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "tags": [
+        "MCP",
+        "RPC",
+        "RUST",
+        "APACHE 2.0"
+      ],
       "notes": "Pre-release. The author supports read-only deployment. Write and admin modes are opt-in. Contract and native writes were exercised on a private test network."
+    },
+    {
+      "id": "noidium-api-mcp",
+      "category": "tools",
+      "relatedCategories": [
+        "analytics"
+      ],
+      "name": "Noidium Data API & Hosted MCP",
+      "description": "Keyless public Parano1d REST API (OpenAPI 3.1), WebSocket live feed, non-custodial Wallet API, and hosted OAuth 2.1 Streamable HTTP MCP server with 60+ market, staking, mempool, NFT, and supervised wallet tools.",
+      "maintainer": "Noidium / Mathias",
+      "url": "https://docs.noidium.com/",
+      "detailsUrl": "https://docs.noidium.com/mcp",
+      "sourceUrl": "https://github.com/noidium/parano1d-api-mcp",
+      "supportUrl": "https://noidium.com/support",
+      "source": "not-applicable",
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "API",
+        "WEBSOCKET",
+        "MCP",
+        "OPENAPI",
+        "OAUTH 2.1"
+      ],
+      "notes": "Public read endpoints and /mcp/public require no API key. Authenticated MCP writes use OAuth 2.1 + PKCE S256 with human wallet approval and spending caps; private keys remain in the user wallet."
     },
     {
       "id": "noid-gpu-node",
@@ -533,22 +796,38 @@
       "url": "https://github.com/DukeNukem-dev/NOID-GPU-Node",
       "sourceUrl": "https://github.com/DukeNukem-dev/NOID-GPU-Node/tree/gpu-node",
       "source": "open",
-      "platforms": ["linux"],
-      "tags": ["CUDA", "PROVING", "NODE", "APACHE 2.0"],
+      "platforms": [
+        "linux"
+      ],
+      "tags": [
+        "CUDA",
+        "PROVING",
+        "NODE",
+        "APACHE 2.0"
+      ],
       "notes": "Experimental Linux build for the Small, Large and Native proof classes. NVIDIA CUDA hardware accelerates proof generation. Hashing workers can connect separately through the mining RPC."
     },
     {
       "id": "gb-permanode",
       "category": "tools",
-      "relatedCategories": ["analytics"],
+      "relatedCategories": [
+        "analytics"
+      ],
       "name": "GB Parano1d Permanode",
       "description": "Open-source archive service that captures Parano1d block bodies into SQLite and exposes a JSON API.",
       "maintainer": "gustlborg",
       "url": "https://github.com/gustlborg/gb-parano1d-permanode",
       "sourceUrl": "https://github.com/gustlborg/gb-parano1d-permanode/tree/master",
       "source": "open",
-      "platforms": ["linux"],
-      "tags": ["ARCHIVE", "SQLITE", "API", "AGPL 3.0"],
+      "platforms": [
+        "linux"
+      ],
+      "tags": [
+        "ARCHIVE",
+        "SQLITE",
+        "API",
+        "AGPL 3.0"
+      ],
       "notes": "Retains block bodies observed while the service is running. History missed during downtime depends on the source node retaining those bodies."
     },
     {
@@ -559,8 +838,14 @@
       "maintainer": "InnovLab / getrigeos",
       "url": "https://rigeos.com/",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["MINING FLEET", "MONITORING", "RIG MANAGEMENT"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "MINING FLEET",
+        "MONITORING",
+        "RIG MANAGEMENT"
+      ]
     },
     {
       "id": "gb-poseidon2b-dual-miner",
@@ -570,8 +855,16 @@
       "maintainer": "gustlborg",
       "url": "https://github.com/gustlborg/gb-poseidon2b-dual-miner",
       "source": "closed",
-      "platforms": ["windows", "linux", "hiveos"],
-      "tags": ["NVIDIA", "DUAL MINING", "CUDA"]
+      "platforms": [
+        "windows",
+        "linux",
+        "hiveos"
+      ],
+      "tags": [
+        "NVIDIA",
+        "DUAL MINING",
+        "CUDA"
+      ]
     },
     {
       "id": "freeforgem",
@@ -581,8 +874,16 @@
       "maintainer": "pepsykolya",
       "url": "https://github.com/pepsykolya/FreeForGem",
       "source": "closed",
-      "platforms": ["windows", "linux", "hiveos"],
-      "tags": ["NVIDIA", "CUDA", "RTX 30/40/50"],
+      "platforms": [
+        "windows",
+        "linux",
+        "hiveos"
+      ],
+      "tags": [
+        "NVIDIA",
+        "CUDA",
+        "RTX 30/40/50"
+      ],
       "notes": "The author publishes host-side Rust code. NOID mining kernels remain proprietary, so this listing is classified as closed source."
     },
     {
@@ -593,8 +894,16 @@
       "maintainer": "kr-miner",
       "url": "https://github.com/kr-miner/krminer",
       "source": "closed",
-      "platforms": ["windows", "linux", "hiveos"],
-      "tags": ["NVIDIA", "CUDA", "RTX 30/40/50"]
+      "platforms": [
+        "windows",
+        "linux",
+        "hiveos"
+      ],
+      "tags": [
+        "NVIDIA",
+        "CUDA",
+        "RTX 30/40/50"
+      ]
     },
     {
       "id": "wildrig-ng",
@@ -604,8 +913,16 @@
       "maintainer": "andru-kun",
       "url": "https://github.com/andru-kun/wildrig-ng",
       "source": "closed",
-      "platforms": ["windows", "linux", "hiveos"],
-      "tags": ["NVIDIA", "AMD", "POSEIDON2B"]
+      "platforms": [
+        "windows",
+        "linux",
+        "hiveos"
+      ],
+      "tags": [
+        "NVIDIA",
+        "AMD",
+        "POSEIDON2B"
+      ]
     },
     {
       "id": "hashpulse",
@@ -615,8 +932,14 @@
       "maintainer": "Aw3n",
       "url": "https://github.com/Aw3n/HashPulse_Miner",
       "source": "closed",
-      "platforms": ["windows", "linux"],
-      "tags": ["CPU", "POSEIDON2B"]
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "CPU",
+        "POSEIDON2B"
+      ]
     },
     {
       "id": "x-miner",
@@ -627,8 +950,16 @@
       "url": "https://github.com/SerpentXSF/X-Miner",
       "sourceUrl": "https://github.com/SerpentXSF/X-Miner/tree/main/src",
       "source": "open",
-      "platforms": ["windows", "linux", "hiveos"],
-      "tags": ["NVIDIA", "AMD", "MIT"],
+      "platforms": [
+        "windows",
+        "linux",
+        "hiveos"
+      ],
+      "tags": [
+        "NVIDIA",
+        "AMD",
+        "MIT"
+      ],
       "notes": "Includes a HiveOS custom-miner package. The author states that this package has not yet been tested on a HiveOS rig."
     },
     {
@@ -639,8 +970,14 @@
       "maintainer": "gustlborg / charlz",
       "url": "https://noid.pool.army/",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["PUBLIC POOL", "PPLNS", "STRATUM"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "PUBLIC POOL",
+        "PPLNS",
+        "STRATUM"
+      ]
     },
     {
       "id": "pqpool",
@@ -650,8 +987,13 @@
       "maintainer": "DukeNukem",
       "url": "https://pqpool.com/noid.html",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["PUBLIC POOL", "STRATUM"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "PUBLIC POOL",
+        "STRATUM"
+      ]
     },
     {
       "id": "himpool",
@@ -661,8 +1003,15 @@
       "maintainer": "HimPool",
       "url": "https://himpool.com/",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["PUBLIC POOL", "PROP", "SOLO", "SOLO LOYALTY"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "PUBLIC POOL",
+        "PROP",
+        "SOLO",
+        "SOLO LOYALTY"
+      ]
     },
     {
       "id": "tazmining",
@@ -672,8 +1021,14 @@
       "maintainer": "TazMining",
       "url": "https://tazmining.ch/coins/Noid/pplns",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["PUBLIC POOL", "PPLNS", "STRATUM"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "PUBLIC POOL",
+        "PPLNS",
+        "STRATUM"
+      ]
     },
     {
       "id": "parano1d-scan",
@@ -684,8 +1039,15 @@
       "url": "https://parano1d-scan.com/blocks/latest",
       "detailsUrl": "https://parano1d-scan.com/api",
       "source": "not-applicable",
-      "platforms": ["web"],
-      "tags": ["EXPLORER", "MEMPOOL", "API", "MARKET DATA"]
+      "platforms": [
+        "web"
+      ],
+      "tags": [
+        "EXPLORER",
+        "MEMPOOL",
+        "API",
+        "MARKET DATA"
+      ]
     }
   ]
 }
